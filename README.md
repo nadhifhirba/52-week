@@ -25,6 +25,10 @@ The plan was reordered by complexity: small, focused builds first; heavier apps 
 - `hyper-delivery` — group delivery cost split
 - `ojol-tools` — ride-hailing driver tools
 
+## Project map
+
+See [`PROJECTS.md`](./PROJECTS.md) for the repo map and the duplicate check.
+
 ## Status
 
 16 prototypes in the repo. The portfolio tracks **12 / 52 built**. Nothing here is a shipped product.
