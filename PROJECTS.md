@@ -8,7 +8,7 @@ No standalone repo has a live URL, stars, forks, or GitHub Pages. All are at 0 s
 
 | App | Standalone repo | Files different from monorepo | Decision |
 |---|---|---:|---|
-| Parkir Sharing | `parkir-sharing` | 0 | Exact duplicate. Safe to archive after this map. |
+| Parkir Sharing | `parkir-sharing` | 0 | Archived 2 Dec 2026. Exact duplicate; monorepo copy kept. |
 | Hyper Delivery | `hyper-delivery` | 1 | Standalone has a `createGroup({...})` fix. Keep as canonical; sync later. |
 | Laundry Optimizer | `laundry-optimizer` | 1 | Keep standalone as canonical; sync later. |
 | Digital Ronda | `digital-ronda` | 2 | Keep standalone as canonical; sync later. |
